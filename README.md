@@ -1,20 +1,25 @@
 # Hi, I'm Francis 👋
 
-I work across IT automation, backend systems, and AI-assisted software development. I like useful tools, clear interfaces, and knowing what happens when a connection drops halfway through Save.
+**I learned computer science and software development through formal university study before adopting generative AI tools.**
+
+I completed McGill University's Certificate in Computers and Information Technology in 2022. My coursework, taught by McGill professors, covered Java, software engineering, database design, networking, and mobile development. That foundation came from lectures, assignments, projects, and debugging code myself.
+
+Today I work across IT automation, backend systems, and AI-assisted software development. I like clear interfaces, recoverable data, and knowing what happens when a connection drops halfway through Save.
 
 ## Out in the open
 
-- **[QA-Suite](https://github.com/slinky07/qa-suite)** — evidence-led QA workflows for Claude and Codex. Independent specialist lanes examine the built product and report what passed, what failed, and what was not tested.
-- **[SQL Server database project](https://github.com/slinky07/SQLServer-Database)** — a team coursework project, from requirements and a data dictionary to relational modelling and implementation.
-- **[My LunarVim setup](https://github.com/slinky07/lvim-config)** — a small look at how I make my editor feel like home.
+- **[QA-Suite](https://github.com/slinky07/qa-suite)**: Evidence-led QA workflows for Claude and Codex, with independent specialist lanes and explicit test limits.
+- **[SQL Server database project](https://github.com/slinky07/SQLServer-Database)**: Team coursework covering requirements, a data dictionary, relational modelling, and implementation.
+- **[My LunarVim setup](https://github.com/slinky07/lvim-config)**: Making my editor feel like home.
 
 ## Behind the scenes
 
-Some of my recent work lives in private repositories:
+Some recent projects remain private:
 
-- **Docket** — a drama library and viewing-time app built with Rust, PostgreSQL, and React/TypeScript. My work spans viewing history, private accounts, import and recovery flows, and scoped MCP tools.
-- **IT tooling** — PowerShell automation for helpdesk workflows and a C# tool for Active Directory administration.
+- **Docket**: A drama library and viewing-time app using Rust, PostgreSQL, and React/TypeScript. Work includes viewing history, private accounts, import and recovery flows, and scoped MCP tools.
+- **WorldClock**: A self-hosted Rust and PostgreSQL clock board. Durable profiles, backup and restore, documented contracts, and owner review gates keep saved state and engineering decisions traceable through changes.
+- **Council workflow**: Reusable agent instructions, independent reviews, versioned decisions, and regression evidence. Repository records preserve context and handoffs between sessions.
+- **CV maker**: A bilingual XeLaTeX CV and cover-letter workflow with modular content, isolated job-specific snapshots, and automated one-page checks.
+- **IT tooling**: PowerShell helpdesk automation and a C# tool for Active Directory administration.
 
-Lately, I'm focused on sharing product rules in the backend, strengthening regression checks, and making AI-assisted work easier to verify.
-
-**Working with:** Rust · PostgreSQL · TypeScript · PowerShell · C# · Java · Lua
+**Working with:** Java · Rust · PostgreSQL · TypeScript · PowerShell · C# · Lua
